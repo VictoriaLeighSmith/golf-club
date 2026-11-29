@@ -116,6 +116,8 @@ There were a few hiccups along the way with this project, mostly around deployin
 
 ![Screenshot of the project running locally in Docker](screenshots/docker-screenshot.png)
 
+![Screenshot of the project running locally in Docker](screenshots/docker-running-terminal.png)
+
 ### Deployment Screenshots
 
 #### AWS RDS Deployed
